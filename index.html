@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>جامعة كربلاء - نظام الحضور</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; background-color: #f4f7f6; padding-top: 50px; }
+        .container { background: white; display: inline-block; padding: 30px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        h1 { color: #2c3e50; }
+        .student { font-size: 18px; margin: 10px 0; padding: 5px; border-bottom: 1px solid #eee; }
+        .present { color: green; font-weight: bold; }
+        .absent { color: red; font-weight: bold; }
+        .qr-code { margin-top: 20px; border: 2px dashed #3498db; padding: 10px; display: inline-block; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>نظام تسجيل الحضور - جامعة كربلاء</h1>
+        <div class="student">1. علاء حسن - <span class="present">حاضر</span></div>
+        <div class="student">2. سارة كريم - <span class="absent">غائب</span></div>
+        <div class="student">3. محمد عدنان - <span class="present">حاضر</span></div>
+        
+        <div class="qr-code">
+            <p style="margin: 0 0 5px 0; font-size: 12px; color: #7f8c8d;">امسح الباركود لتسجيل سريع</p>
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://uokerbala.edu.iq" alt="QR Code">
+        </div>
+        <h3 style="color:#3498db; margin-top:20px;">جاهز للعرض والمناقشة 🎓</h3>
+    </div>
+</body>
+</html>
